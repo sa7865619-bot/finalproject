@@ -1,0 +1,119 @@
+📄 Project Description
+
+Rabia’s Online Mart is a frontend-based e-commerce web application designed to simulate an online shopping experience. The project allows users to browse products, add items to a cart, create an account, log in, and proceed to checkout with a demo payment system.
+
+This project was developed using HTML, CSS, and JavaScript without any external frameworks to strengthen core web development skills.
+
+⏱ Development Duration
+
+This project was completed over a period of 15 days, following a step-by-step development process:
+
+Planning website structure and pages
+
+Designing layout and user interface
+
+Writing clean and reusable code
+
+Implementing JavaScript logic
+
+Testing and improving user experience
+
+🛠 Technologies Used
+
+HTML5 – Page structure and content
+
+CSS3 – Styling, layout, and responsive design
+
+JavaScript (Vanilla JS) – Logic, interactivity, and localStorage
+
+No templates or copied code were used. All files were written manually.
+
+📂 Project Modules
+1. Home Page
+
+Displays store introduction
+
+Navigation to all sections
+
+2. Product Pages
+
+Cakes
+
+Grocery
+
+Clothing
+Each product has an “Add to Cart” option.
+
+3. Cart & Checkout
+
+Items stored using JavaScript localStorage
+
+User can proceed to payment
+
+4. Login & Signup System
+
+User registration and login functionality
+
+Data stored securely in browser localStorage
+
+Separate authentication files (auth.css, auth.js)
+
+5. Payment Page (Demo)
+
+Simulated payment interface
+
+Displays successful payment message
+
+Clears cart data after payment
+
+🎯 Key Features
+
+Original UI design
+
+Clean and readable code
+
+Separate CSS and JS files
+
+Beginner-friendly logic
+
+No external libraries
+
+Fully functional demo project
+
+📚 Learning Outcomes
+
+Through this project, I learned:
+
+Structuring multi-page websites
+
+Designing responsive layouts
+
+DOM manipulation using JavaScript
+
+Using localStorage for data handling
+
+Improving code organization
+
+Debugging and testing frontend applications
+
+🔒 Note
+
+This project is created for educational purposes only.
+The payment system is a demo simulation and does not process real transactions.
+
+👩‍💻 Developer
+
+Developed by: Rabia
+Role: Frontend Web Developer (Student Project)
+
+Agar aap chahen to main:
+
+Teacher ke questions ke answers
+
+Viva explanation
+
+Flowchart / working explanation
+
+Screenshots ke captions
+
+bhi bana dunga 💯

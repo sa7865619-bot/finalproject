@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-nav">
+  <h1>Checkout</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="checkout-form">
+  <h2>Confirm Your Order</h2>
+  <ul id="cartList"></ul>
+  <h3>Total: Rs <span id="cartTotal">0</span></h3>
+  <button onclick="goToPayment()">Proceed to Payment</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

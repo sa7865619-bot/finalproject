@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cakes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-nav">
+  <h1>Cakes</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="products">
+  <div class="card">
+    <img src="mchoco.jpg.jpg" alt="Chocolate Cakes">
+    <h3>Chocolate Cake</h3>
+    <p>Rs 1200</p>
+    <button onclick="addToCart('Chocolate Cake', 1200)">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="vanila.jpg.jpg" alt="Vanilla Cake">
+    <h3>Vanilla Cake</h3>
+    <p>Rs 1000</p>
+    <button onclick="addToCart('Vanilla Cake', 1000)">Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rabia's Online Mart
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
